@@ -1,0 +1,987 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nutrition Hub - FitCore</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <meta name="description" content="Comprehensive nutrition guidance, meal planning, and dietary support to fuel your fitness journey with FitCore's expert-backed nutrition hub." />
+<script type="module" src="https://static.rocket.new/rocket-web.js?_cfg=https%3A%2F%2Ffitcore3627back.builtwithrocket.new&_be=https%3A%2F%2Fapplication.rocket.new&_v=0.1.8"></script>
+</head>
+<body class="bg-background text-text-primary">
+    <!-- Navigation Header -->
+    <nav class="bg-surface shadow-card sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#2D5A27" stroke="#32CD32" stroke-width="2"/>
+                            <path d="M12 20h16M20 12v16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="6" fill="none" stroke="#32CD32" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="ml-3">
+                        <h1 class="text-xl font-bold text-primary">FitCore</h1>
+                        <p class="text-xs text-text-secondary">Fitness Ecosystem</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="homepage.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Home</a>
+                        <a href="live_classes_on_demand_studio.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Live Classes</a>
+                        <a href="nutrition_hub.html" class="text-primary font-medium px-3 py-2 rounded-md text-sm bg-primary-50">Nutrition</a>
+                        <a href="expert_guidance_center.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Expert Guidance</a>
+                        <a href="progress_dashboard.html" class="text-text-secondary hover:text-primary px-3 py-2 rounded-md text-sm transition-colors">Dashboard</a>
+                    </div>
+                </div>
+
+                <!-- CTA Buttons -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <button class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary-800 transition-colors">Start Free Trial</button>
+                    <button class="text-primary border border-primary px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary-50 transition-colors">Sign In</button>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button class="text-text-secondary hover:text-primary p-2">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 bg-gradient-to-br from-primary-50 to-accent-50 overflow-hidden">
+        <div class="absolute inset-0">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Healthy nutrition and meal planning" class="w-full h-full object-cover opacity-20" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+        </div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-primary mb-6">
+                    Nutrition Hub
+                </h1>
+                <p class="text-xl md:text-2xl text-text-secondary mb-8 max-w-3xl mx-auto">
+                    Fuel your fitness journey with science-backed nutrition guidance, personalized meal planning, and expert dietary support.
+                </p>
+                
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl mx-auto mb-8">
+                    <div class="bg-surface bg-opacity-90 backdrop-blur-sm rounded-lg p-4 shadow-card">
+                        <div class="text-3xl font-bold text-primary">1,000+</div>
+                        <div class="text-sm text-text-secondary">Healthy Recipes</div>
+                    </div>
+                    <div class="bg-surface bg-opacity-90 backdrop-blur-sm rounded-lg p-4 shadow-card">
+                        <div class="text-3xl font-bold text-secondary">50+</div>
+                        <div class="text-sm text-text-secondary">Meal Plans</div>
+                    </div>
+                    <div class="bg-surface bg-opacity-90 backdrop-blur-sm rounded-lg p-4 shadow-card">
+                        <div class="text-3xl font-bold text-accent">24/7</div>
+                        <div class="text-sm text-text-secondary">Expert Support</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="#mealPlan_link">
+                        <button class="bg-primary text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-primary-800 transition-colors shadow-card">
+                        Create Meal Plan
+                    </button>
+                    </a>
+                    <a href="#recipes_link">
+                        <button class="border-2 border-primary text-primary px-8 py-4 rounded-xl text-lg font-semibold hover:bg-primary-50 transition-colors">
+                        Browse Recipes
+                    </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meal Planning Assistant -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16"  id="mealPlan_link">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Smart Meal Planning Assistant</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Get personalized weekly meal plans based on your fitness goals, dietary preferences, and lifestyle.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <!-- Meal Planning Form -->
+                <div class="bg-primary-50 rounded-2xl p-8" >
+                    <h3 class="text-2xl font-bold text-primary mb-6">Create Your Personalized Plan</h3>
+                    
+                    <form class="space-y-6">
+                        <!-- Fitness Goal -->
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Fitness Goal</label>
+                            <select class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option>Weight Loss</option>
+                                <option>Muscle Gain</option>
+                                <option>Maintenance</option>
+                                <option>Athletic Performance</option>
+                            </select>
+                        </div>
+
+                        <!-- Dietary Preferences -->
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Dietary Preferences</label>
+                            <div class="grid grid-cols-2 gap-3">
+                                <label class="flex items-center space-x-2">
+                                    <input type="checkbox" class="rounded border-primary-300 text-primary focus:ring-primary" />
+                                    <span class="text-sm">Vegetarian</span>
+                                </label>
+                                <label class="flex items-center space-x-2">
+                                    <input type="checkbox" class="rounded border-primary-300 text-primary focus:ring-primary" />
+                                    <span class="text-sm">Vegan</span>
+                                </label>
+                                <label class="flex items-center space-x-2">
+                                    <input type="checkbox" class="rounded border-primary-300 text-primary focus:ring-primary" />
+                                    <span class="text-sm">Keto</span>
+                                </label>
+                                <label class="flex items-center space-x-2">
+                                    <input type="checkbox" class="rounded border-primary-300 text-primary focus:ring-primary" />
+                                    <span class="text-sm">Paleo</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Cooking Skill Level -->
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Cooking Skill Level</label>
+                            <div class="flex space-x-4">
+                                <label class="flex items-center space-x-2">
+                                    <input type="radio" name="skill" class="text-primary focus:ring-primary" />
+                                    <span class="text-sm">Beginner</span>
+                                </label>
+                                <label class="flex items-center space-x-2">
+                                    <input type="radio" name="skill" class="text-primary focus:ring-primary" />
+                                    <span class="text-sm">Intermediate</span>
+                                </label>
+                                <label class="flex items-center space-x-2">
+                                    <input type="radio" name="skill" class="text-primary focus:ring-primary" />
+                                    <span class="text-sm">Advanced</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Time Availability -->
+                        <div>
+                            <label class="block text-sm font-medium text-primary mb-2">Cooking Time Available</label>
+                            <select class="w-full px-4 py-3 border border-primary-200 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent">
+                                <option>15-30 minutes</option>
+                                <option>30-45 minutes</option>
+                                <option>45-60 minutes</option>
+                                <option>60+ minutes</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary-800 transition-colors">
+                            Generate My Meal Plan
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Sample Meal Plan Preview -->
+                <div class="space-y-6">
+                    <div class="bg-surface rounded-xl shadow-card overflow-hidden">
+                        <div class="bg-gradient-to-r from-primary to-primary-600 text-white p-4">
+                            <h4 class="text-lg font-semibold">Sample Weekly Plan</h4>
+                            <p class="text-primary-100 text-sm">Weight Loss • Vegetarian • Intermediate</p>
+                        </div>
+                        
+                        <div class="p-6 space-y-4">
+                            <!-- Day 1 -->
+                            <div class="border-l-4 border-primary pl-4">
+                                <h5 class="font-semibold text-primary">Monday</h5>
+                                <div class="text-sm text-text-secondary space-y-1">
+                                    <p><strong>Breakfast:</strong> Greek Yogurt Parfait with Berries</p>
+                                    <p><strong>Lunch:</strong> Quinoa Buddha Bowl</p>
+                                    <p><strong>Dinner:</strong> Lentil Curry with Brown Rice</p>
+                                    <p><strong>Snack:</strong> Apple with Almond Butter</p>
+                                </div>
+                                <div class="mt-2 text-xs text-accent font-medium">1,450 calories • 45g protein</div>
+                            </div>
+
+                            <!-- Day 2 -->
+                            <div class="border-l-4 border-secondary pl-4">
+                                <h5 class="font-semibold text-primary">Tuesday</h5>
+                                <div class="text-sm text-text-secondary space-y-1">
+                                    <p><strong>Breakfast:</strong> Overnight Oats with Chia Seeds</p>
+                                    <p><strong>Lunch:</strong> Mediterranean Wrap</p>
+                                    <p><strong>Dinner:</strong> Stuffed Bell Peppers</p>
+                                    <p><strong>Snack:</strong> Mixed Nuts & Dried Fruit</p>
+                                </div>
+                                <div class="mt-2 text-xs text-accent font-medium">1,420 calories • 42g protein</div>
+                            </div>
+
+                            <div class="text-center pt-4">
+                                <button class="text-primary hover:text-primary-800 font-medium">View Full 7-Day Plan →</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Collections -->
+    <section class="py-20 bg-primary-50" id="recipes_link">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8" >
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4" >Recipe Collections</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Discover delicious, nutritious recipes organized by your specific fitness and lifestyle needs.
+                </p>
+            </div>
+
+            <!-- Recipe Categories -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                <!-- Post-Workout Recovery -->
+                <div class="bg-surface rounded-2xl overflow-hidden shadow-card hover:shadow-lg transition-shadow cursor-pointer">
+                    <div class="relative">
+                        <img src="https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Post-workout recovery meals" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">
+                            25 Recipes
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Post-Workout Recovery</h3>
+                        <p class="text-text-secondary mb-4">Protein-rich meals designed to optimize muscle recovery and replenish energy stores after intense training sessions.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-text-secondary">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                                <span>15-30 min</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 font-medium">Explore →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Busy Professional Meals -->
+                <div class="bg-surface rounded-2xl overflow-hidden shadow-card hover:shadow-lg transition-shadow cursor-pointer">
+                    <div class="relative">
+                        <img src="https://images.pixabay.com/photo/2017/05/11/19/44/fresh-fruits-2305192_1280.jpg" alt="Quick healthy meals for busy professionals" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            40 Recipes
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Busy Professional Meals</h3>
+                        <p class="text-text-secondary mb-4">Quick, nutritious meals that can be prepared in under 20 minutes or made ahead for busy weekdays.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-text-secondary">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                                </svg>
+                                <span>Under 20 min</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 font-medium">Explore →</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family-Friendly Fitness Food -->
+                <div class="bg-surface rounded-2xl overflow-hidden shadow-card hover:shadow-lg transition-shadow cursor-pointer">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Family-friendly healthy meals" class="w-full h-48 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2017/05/11/19/44/fresh-fruits-2305192_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 right-4 bg-purple-600 text-white px-3 py-1 rounded-full text-sm font-medium">
+                            35 Recipes
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Family-Friendly Fitness Food</h3>
+                        <p class="text-text-secondary mb-4">Healthy meals that please both fitness enthusiasts and picky eaters, making nutrition a family affair.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-2 text-sm text-text-secondary">
+                                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                                </svg>
+                                <span>Kid-approved</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 font-medium">Explore →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Featured Recipe -->
+            <div class="bg-surface rounded-2xl shadow-card overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-2">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Featured recipe - Quinoa Power Bowl" class="w-full h-64 lg:h-full object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/1640777/pexels-photo-1640777.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Featured Recipe
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-primary mb-4">Quinoa Power Bowl</h3>
+                        <p class="text-text-secondary mb-6">A complete protein-packed meal featuring quinoa, roasted vegetables, and tahini dressing. Perfect for post-workout recovery or a satisfying lunch.</p>
+                        
+                        <!-- Recipe Stats -->
+                        <div class="grid grid-cols-3 gap-4 mb-6">
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-primary">25</div>
+                                <div class="text-xs text-text-secondary">Minutes</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-secondary">420</div>
+                                <div class="text-xs text-text-secondary">Calories</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-2xl font-bold text-accent">18g</div>
+                                <div class="text-xs text-text-secondary">Protein</div>
+                            </div>
+                        </div>
+
+                        <!-- Rating -->
+                        <div class="flex items-center space-x-2 mb-6">
+                            <div class="flex text-yellow-400">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                </svg>
+                            </div>
+                            <span class="text-text-secondary">4.8 (124 reviews)</span>
+                        </div>
+
+                        <button class="bg-primary text-white px-6 py-3 rounded-lg font-semibold hover:bg-primary-800 transition-colors">
+                            Get Recipe
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Macro Calculator & Tools -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Nutrition Tools & Calculators</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Understand your nutritional needs with our science-backed calculators and tracking tools.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Macro Calculator -->
+                <div class="bg-gradient-to-br from-primary-50 to-accent-50 rounded-2xl p-8">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-primary text-white rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary">Macro Calculator</h3>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-6">Calculate your daily macronutrient needs based on your goals and activity level.</p>
+                    
+                    <!-- Sample Results -->
+                    <div class="bg-surface rounded-xl p-6 mb-6">
+                        <h4 class="font-semibold text-primary mb-4">Your Daily Targets</h4>
+                        <div class="space-y-4">
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Calories</span>
+                                <span class="font-bold text-primary">1,850</span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Protein</span>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-20 bg-primary-200 rounded-full h-2">
+                                        <div class="bg-primary h-2 rounded-full" style="width: 65%"></div>
+                                    </div>
+                                    <span class="font-bold text-primary">120g</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Carbs</span>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-20 bg-secondary-200 rounded-full h-2">
+                                        <div class="bg-secondary h-2 rounded-full" style="width: 45%"></div>
+                                    </div>
+                                    <span class="font-bold text-secondary">185g</span>
+                                </div>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="text-text-secondary">Fats</span>
+                                <div class="flex items-center space-x-2">
+                                    <div class="w-20 bg-accent-200 rounded-full h-2">
+                                        <div class="bg-accent h-2 rounded-full" style="width: 35%"></div>
+                                    </div>
+                                    <span class="font-bold text-accent">62g</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-primary text-white py-3 rounded-lg font-semibold hover:bg-primary-800 transition-colors">
+                        Calculate My Macros
+                    </button>
+                </div>
+
+                <!-- Interactive Tools Grid -->
+                <div class="space-y-6">
+                    <!-- Hydration Tracker -->
+                    <div class="bg-gradient-to-r from-blue-50 to-blue-100 rounded-xl p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <div class="flex items-center space-x-3">
+                                <div class="w-10 h-10 bg-blue-500 text-white rounded-lg flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 7.172V5L8 4z"/>
+                                    </svg>
+                                </div>
+                                <h4 class="text-lg font-semibold text-blue-800">Hydration Tracker</h4>
+                            </div>
+                            <span class="text-2xl font-bold text-blue-600">6/8</span>
+                        </div>
+                        <p class="text-blue-700 text-sm mb-3">Track your daily water intake for optimal performance</p>
+                        <div class="flex space-x-2">
+                            <div class="flex-1 bg-blue-200 rounded-full h-3">
+                                <div class="bg-blue-500 h-3 rounded-full" style="width: 75%"></div>
+                            </div>
+                            <span class="text-sm text-blue-600">75%</span>
+                        </div>
+                    </div>
+
+                    <!-- Supplement Guidance -->
+                    <div class="bg-gradient-to-r from-purple-50 to-purple-100 rounded-xl p-6">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-10 h-10 bg-purple-500 text-white rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 7.172V5L8 4z"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-lg font-semibold text-purple-800">Supplement Guidance</h4>
+                        </div>
+                        <p class="text-purple-700 text-sm mb-4">Evidence-based supplement recommendations for your goals</p>
+                        <button class="bg-purple-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-purple-600 transition-colors">
+                            Get Recommendations
+                        </button>
+                    </div>
+
+                    <!-- Restaurant Dining Tips -->
+                    <div class="bg-gradient-to-r from-orange-50 to-orange-100 rounded-xl p-6">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-10 h-10 bg-orange-500 text-white rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                                </svg>
+                            </div>
+                            <h4 class="text-lg font-semibold text-orange-800">Restaurant Dining Tips</h4>
+                        </div>
+                        <p class="text-orange-700 text-sm mb-4">Maintain your nutrition goals while eating out</p>
+                        <button class="bg-orange-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-orange-600 transition-colors">
+                            Browse Tips
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Myth Busters -->
+    <section class="py-20 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Nutrition Myth Busters</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Get the facts straight with science-backed explanations from our registered dietitians.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Myth 1 -->
+                <div class="bg-surface rounded-xl shadow-card p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-error text-white rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </div>
+                        <span class="bg-error text-white px-3 py-1 rounded-full text-sm font-medium">MYTH</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-primary mb-3">"Carbs Make You Fat"</h3>
+                    <p class="text-text-secondary text-sm mb-4">Carbohydrates are essential for energy and muscle recovery. The key is choosing complex carbs and timing them around your workouts.</p>
+                    <button class="text-primary hover:text-primary-800 font-medium text-sm">Read Full Explanation →</button>
+                </div>
+
+                <!-- Myth 2 -->
+                <div class="bg-surface rounded-xl shadow-card p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-error text-white rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </div>
+                        <span class="bg-error text-white px-3 py-1 rounded-full text-sm font-medium">MYTH</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-primary mb-3">"Eating After 8 PM Causes Weight Gain"</h3>
+                    <p class="text-text-secondary text-sm mb-4">Weight gain is about total calorie intake, not timing. Late-night eating can be part of a healthy diet when planned properly.</p>
+                    <button class="text-primary hover:text-primary-800 font-medium text-sm">Read Full Explanation →</button>
+                </div>
+
+                <!-- Myth 3 -->
+                <div class="bg-surface rounded-xl shadow-card p-6 hover:shadow-lg transition-shadow">
+                    <div class="flex items-center space-x-3 mb-4">
+                        <div class="w-10 h-10 bg-error text-white rounded-full flex items-center justify-center">
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                            </svg>
+                        </div>
+                        <span class="bg-error text-white px-3 py-1 rounded-full text-sm font-medium">MYTH</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-primary mb-3">"You Need Protein Immediately After Working Out"</h3>
+                    <p class="text-text-secondary text-sm mb-4">The "anabolic window" is much longer than previously thought. Focus on total daily protein intake rather than precise timing.</p>
+                    <button class="text-primary hover:text-primary-800 font-medium text-sm">Read Full Explanation →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fuel Your Workout -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Fuel Your Workout</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Optimize your performance with strategic pre and post-workout nutrition timing and choices.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <!-- Pre-Workout Nutrition -->
+                <div class="bg-gradient-to-br from-secondary-50 to-secondary-100 rounded-2xl p-8">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-secondary text-white rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary">Pre-Workout Fuel</h3>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-6">Energize your training with the right nutrients at the right time.</p>
+                    
+                    <!-- Timing Guide -->
+                    <div class="space-y-4 mb-6">
+                        <div class="bg-surface rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-primary">2-3 Hours Before</h4>
+                                <span class="text-sm text-secondary bg-secondary-100 px-2 py-1 rounded">Full Meal</span>
+                            </div>
+                            <p class="text-sm text-text-secondary">Balanced meal with complex carbs, lean protein, and healthy fats</p>
+                            <p class="text-xs text-accent font-medium mt-1">Example: Grilled chicken with quinoa and vegetables</p>
+                        </div>
+                        
+                        <div class="bg-surface rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-primary">30-60 Minutes Before</h4>
+                                <span class="text-sm text-secondary bg-secondary-100 px-2 py-1 rounded">Light Snack</span>
+                            </div>
+                            <p class="text-sm text-text-secondary">Quick-digesting carbs with minimal fiber and fat</p>
+                            <p class="text-xs text-accent font-medium mt-1">Example: Banana with a small amount of honey</p>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-secondary text-white py-3 rounded-lg font-semibold hover:bg-secondary-600 transition-colors">
+                        Get Pre-Workout Meal Ideas
+                    </button>
+                </div>
+
+                <!-- Post-Workout Recovery -->
+                <div class="bg-gradient-to-br from-accent-50 to-accent-100 rounded-2xl p-8">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-12 h-12 bg-accent text-white rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold text-primary">Post-Workout Recovery</h3>
+                    </div>
+                    
+                    <p class="text-text-secondary mb-6">Optimize recovery and muscle building with strategic nutrition.</p>
+                    
+                    <!-- Recovery Timeline -->
+                    <div class="space-y-4 mb-6">
+                        <div class="bg-surface rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-primary">Within 30 Minutes</h4>
+                                <span class="text-sm text-accent bg-accent-100 px-2 py-1 rounded">Priority Window</span>
+                            </div>
+                            <p class="text-sm text-text-secondary">Protein + carbs to kickstart recovery process</p>
+                            <p class="text-xs text-accent font-medium mt-1">Example: Protein shake with banana</p>
+                        </div>
+                        
+                        <div class="bg-surface rounded-lg p-4">
+                            <div class="flex items-center justify-between mb-2">
+                                <h4 class="font-semibold text-primary">Within 2 Hours</h4>
+                                <span class="text-sm text-accent bg-accent-100 px-2 py-1 rounded">Complete Meal</span>
+                            </div>
+                            <p class="text-sm text-text-secondary">Balanced meal to fully replenish and rebuild</p>
+                            <p class="text-xs text-accent font-medium mt-1">Example: Salmon with sweet potato and broccoli</p>
+                        </div>
+                    </div>
+                    
+                    <button class="w-full bg-accent text-white py-3 rounded-lg font-semibold hover:bg-accent-600 transition-colors">
+                        Get Recovery Meal Plans
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Nutritionist Consultations -->
+    <section class="py-20 bg-primary-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Expert Nutritionist Consultations</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Get personalized nutrition guidance from certified professionals who understand your fitness goals.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Nutritionist 1 -->
+                <div class="bg-surface rounded-2xl overflow-hidden shadow-card hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Dr. Sarah Martinez - Sports Nutritionist" class="w-full h-64 object-cover" loading="lazy" onerror="this.src='https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            RD, CSSD
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Dr. Sarah Martinez</h3>
+                        <p class="text-secondary font-medium mb-3">Sports Nutrition Specialist</p>
+                        <p class="text-text-secondary text-sm mb-4">15+ years helping athletes and fitness enthusiasts optimize performance through strategic nutrition planning.</p>
+                        
+                        <!-- Specializations -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Performance Nutrition</span>
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Body Composition</span>
+                            <span class="bg-primary-100 text-primary px-2 py-1 rounded text-xs">Meal Planning</span>
+                        </div>
+
+                        <!-- Rating & Booking -->
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-1">
+                                <div class="flex text-yellow-400">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-sm text-text-secondary">4.9 (87 reviews)</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 font-medium text-sm">Book Consultation</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nutritionist 2 -->
+                <div class="bg-surface rounded-2xl overflow-hidden shadow-card hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://images.pixabay.com/photo/2017/03/14/03/20/woman-2141808_1280.jpg" alt="Lisa Chen - Plant-Based Nutrition Expert" class="w-full h-64 object-cover" loading="lazy" onerror="this.src='https://images.pexels.com/photos/5327585/pexels-photo-5327585.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-accent text-white px-3 py-1 rounded-full text-sm font-medium">
+                            RD, MS
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Lisa Chen</h3>
+                        <p class="text-accent font-medium mb-3">Plant-Based Nutrition Expert</p>
+                        <p class="text-text-secondary text-sm mb-4">Specializing in plant-based diets for athletes and helping clients thrive on sustainable nutrition plans.</p>
+                        
+                        <!-- Specializations -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded text-xs">Plant-Based Diets</span>
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded text-xs">Sustainable Nutrition</span>
+                            <span class="bg-accent-100 text-accent px-2 py-1 rounded text-xs">Weight Management</span>
+                        </div>
+
+                        <!-- Rating & Booking -->
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-1">
+                                <div class="flex text-yellow-400">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-sm text-text-secondary">4.8 (64 reviews)</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 font-medium text-sm">Book Consultation</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Nutritionist 3 -->
+                <div class="bg-surface rounded-2xl overflow-hidden shadow-card hover:shadow-lg transition-shadow">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Dr. Michael Thompson - Clinical Nutritionist" class="w-full h-64 object-cover" loading="lazy" onerror="this.src='https://images.pixabay.com/photo/2017/03/14/03/20/woman-2141808_1280.jpg'; this.onerror=null;" />
+                        <div class="absolute top-4 left-4 bg-secondary text-white px-3 py-1 rounded-full text-sm font-medium">
+                            PhD, RD
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Dr. Michael Thompson</h3>
+                        <p class="text-secondary font-medium mb-3">Clinical Nutritionist</p>
+                        <p class="text-text-secondary text-sm mb-4">Expert in medical nutrition therapy and helping clients with specific dietary restrictions achieve their fitness goals.</p>
+                        
+                        <!-- Specializations -->
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Medical Nutrition</span>
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Dietary Restrictions</span>
+                            <span class="bg-secondary-100 text-secondary px-2 py-1 rounded text-xs">Metabolic Health</span>
+                        </div>
+
+                        <!-- Rating & Booking -->
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center space-x-1">
+                                <div class="flex text-yellow-400">
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                    <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20">
+                                        <path d="M10 15l-5.878 3.09 1.123-6.545L.489 6.91l6.572-.955L10 0l2.939 5.955 6.572.955-4.756 4.635 1.123 6.545z"/>
+                                    </svg>
+                                </div>
+                                <span class="text-sm text-text-secondary">4.9 (112 reviews)</span>
+                            </div>
+                            <button class="text-primary hover:text-primary-800 font-medium text-sm">Book Consultation</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Member Success Stories -->
+    <section class="py-20 bg-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-primary mb-4">Member Success Stories</h2>
+                <p class="text-xl text-text-secondary max-w-3xl mx-auto">
+                    Real transformations through sustainable nutrition changes and expert guidance.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Success Story 1 -->
+                <div class="bg-gradient-to-br from-primary-50 to-primary-100 rounded-2xl p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-16 h-16 bg-primary-200 rounded-full flex items-center justify-center">
+                            <span class="text-primary font-bold text-xl">J</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">Jessica's Transformation</h3>
+                            <p class="text-text-secondary">Lost 25 lbs in 4 months</p>
+                        </div>
+                    </div>
+                    
+                    <blockquote class="text-text-secondary mb-6 italic">
+                        "The meal planning assistant changed everything for me. I went from eating fast food daily to preparing nutritious meals that actually taste amazing. Dr. Martinez helped me understand that I didn't need to starve myself - just eat smarter."
+                    </blockquote>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-primary">25 lbs</div>
+                            <div class="text-sm text-text-secondary">Weight Lost</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-secondary">4 months</div>
+                            <div class="text-sm text-text-secondary">Timeline</div>
+                        </div>
+                    </div>
+                    
+                    <button class="text-primary hover:text-primary-800 font-medium">Read Full Story →</button>
+                </div>
+
+                <!-- Success Story 2 -->
+                <div class="bg-gradient-to-br from-accent-50 to-accent-100 rounded-2xl p-8">
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="w-16 h-16 bg-accent-200 rounded-full flex items-center justify-center">
+                            <span class="text-accent-800 font-bold text-xl">M</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-primary">Mark's Plant-Based Journey</h3>
+                            <p class="text-text-secondary">Improved energy & performance</p>
+                        </div>
+                    </div>
+                    
+                    <blockquote class="text-text-secondary mb-6 italic">
+                        "I was skeptical about plant-based nutrition for strength training, but Lisa Chen showed me how to get all the protein I need. My recovery improved dramatically, and I feel more energetic than ever."
+                    </blockquote>
+                    
+                    <div class="grid grid-cols-2 gap-4 mb-6">
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-accent">15 lbs</div>
+                            <div class="text-sm text-text-secondary">Muscle Gained</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-2xl font-bold text-secondary">6 months</div>
+                            <div class="text-sm text-text-secondary">Plant-Based</div>
+                        </div>
+                    </div>
+                    
+                    <button class="text-primary hover:text-primary-800 font-medium">Read Full Story →</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-primary to-primary-800 text-white">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-6xl font-bold mb-6">
+                Start Your Nutrition Journey Today
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 text-primary-100">
+                Join thousands who've transformed their health with FitCore's comprehensive nutrition guidance and expert support.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-8">
+                <button class="bg-accent hover:bg-accent-600 text-white px-8 py-4 rounded-xl text-lg font-semibold transition-all transform hover:scale-105 shadow-lg">
+                    Create My Meal Plan
+                </button>
+                <button class="border-2 border-white text-white hover:bg-white hover:text-primary px-8 py-4 rounded-xl text-lg font-semibold transition-all">
+                    Book Nutritionist Consultation
+                </button>
+            </div>
+
+            <p class="text-primary-200 text-sm">
+                Start with our free meal planning assistant • Expert consultations available • Science-backed guidance
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-2">
+                    <div class="flex items-center mb-4">
+                        <svg class="h-10 w-10" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="18" fill="#2D5A27" stroke="#32CD32" stroke-width="2"/>
+                            <path d="M12 20h16M20 12v16" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                            <circle cx="20" cy="20" r="6" fill="none" stroke="#32CD32" stroke-width="2"/>
+                        </svg>
+                        <div class="ml-3">
+                            <h3 class="text-xl font-bold">FitCore</h3>
+                            <p class="text-sm text-primary-200">Your Strongest Self Starts From Your Core</p>
+                        </div>
+                    </div>
+                    <p class="text-primary-200 mb-6 max-w-md">
+                        Transform your fitness journey with our comprehensive wellness ecosystem. Science-backed training, supportive community, and expert guidance all in one platform.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M22.46 6c-.77.35-1.6.58-2.46.69.88-.53 1.56-1.37 1.88-2.38-.83.5-1.75.85-2.72 1.05C18.37 4.5 17.26 4 16 4c-2.35 0-4.27 1.92-4.27 4.29 0 .34.04.67.11.98C8.28 9.09 5.11 7.38 3 4.79c-.37.63-.58 1.37-.58 2.15 0 1.49.75 2.81 1.91 3.56-.71 0-1.37-.2-1.95-.5v.03c0 2.08 1.48 3.82 3.44 4.21a4.22 4.22 0 0 1-1.93.07 4.28 4.28 0 0 0 4 2.98 8.521 8.521 0 0 1-5.33 1.84c-.34 0-.68-.02-1.02-.06C3.44 20.29 5.7 21 8.12 21 16 21 20.33 14.46 20.33 8.79c0-.19 0-.37-.01-.56.84-.6 1.56-1.36 2.14-2.23z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.174-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.402.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.357-.629-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24.009 12.017 24.009c6.624 0 11.99-5.367 11.99-11.988C24.007 5.367 18.641.001.012.001z.017-.001z"/>
+                            </svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="homepage.html" class="text-primary-200 hover:text-white transition-colors">Home</a></li>
+                        <li><a href="live_classes_on_demand_studio.html" class="text-primary-200 hover:text-white transition-colors">Live Classes</a></li>
+                        <li><a href="nutrition_hub.html" class="text-primary-200 hover:text-white transition-colors">Nutrition Hub</a></li>
+                        <li><a href="expert_guidance_center.html" class="text-primary-200 hover:text-white transition-colors">Expert Guidance</a></li>
+                        <li><a href="progress_dashboard.html" class="text-primary-200 hover:text-white transition-colors">Progress Dashboard</a></li>
+                    </ul>
+                </div>
+
+                <!-- Support -->
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Support</h4>
+                    <ul class="space-y-2">
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">Help Center</a></li>
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">Contact Us</a></li>
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">Privacy Policy</a></li>
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">Terms of Service</a></li>
+                        <li><a href="javascript:void(0)" class="text-primary-200 hover:text-white transition-colors">Community Guidelines</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-primary-800 mt-12 pt-8 text-center">
+                <p class="text-primary-200">
+                    © 2025 FitCore. All Rights Reserved. | Transforming lives through fitness, one core at a time.
+                </p>
+            </div>
+        </div>
+    </footer>
+<script id="dhws-dataInjector" src="../public/dhws-data-injector.js"></script>
+</body>
+</html>
